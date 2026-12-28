@@ -1,5 +1,5 @@
 # This is test project. 2 sites with HTTPS on one VPS
-here I will test diferent new skills for me
+here I will test different new skills for me
 
 Consist of dockers Caddy, nginx x2
 
