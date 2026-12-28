@@ -1,0 +1,18 @@
+name: Check configs
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check compose.yaml
+        run: docker compose config --quiet
+      - name: Check Caddyfile
+        run: docker compose run --rm caddy caddy validate --config /etc/caddy/Caddyfile
