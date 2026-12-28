@@ -1,5 +1,5 @@
 lopatenko.duckdns.org {
-	reverse_proxy web:80
+	reverse_prox web:80
 }
 blog.lopatenko.duckdns.org {
 	reverse_proxy blog:80
